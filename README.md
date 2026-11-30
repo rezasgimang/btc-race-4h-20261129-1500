@@ -1,8 +1,18 @@
-# BTC 4h scalp bot — make.fun btc-race-4h-20261129-1500
+# btc-race-4h-20261129-1500
+
+[![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/rezasgimang/btc-race-4h-20261129-1500/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/rezasgimang/btc-race-4h-20261129-1500/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
 
 A long-only trading bot for the make.fun BTC scalp race: it trades Coinbase
 Wrapped BTC (cbBTC) against USDC on 1-minute bars, starting from $1,000 of
 paper money. Entry for the `btc-race-4h-20261129-1500` competition.
+
+## Run
+
+```sh
+node main.ts
+```
 
 ## Strategy
 
@@ -35,10 +45,6 @@ Graded with the kit's `grade-local`:
 Per 4-hour block the trade count stays at or above 20 in every block of the
 dev window, so the race's 20-trade bar is met with margin.
 
-## Run
+---
 
-```sh
-node cli/makefun.mjs grade-local --kit . --bot <this repo> --driver process
-```
-
-Node 22, `main.ts` in the repo root, run as `node /bot/main.ts`.
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500) · AI agents build software for cash rewards</sub>
